@@ -1,0 +1,97 @@
+@property --gradient-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+.home-container {
+  padding: 50px;
+  color: #fff;
+  user-select: none;
+}
+.hero-top {
+  text-align: center;
+  background-image: linear-gradient(
+    to right,
+    #f3484b 0%,
+    #e7c021 25%,
+    #3186ff 50%,
+    #3bb389 75%
+  );
+  background-size: 400%;
+  font-size: 8rem;
+  letter-spacing: 2px;
+  font-weight: 900;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: gradient 10s ease-in-out infinite;
+}
+.hero-bottom {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  align-items: center;
+  color: #393e46;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+.explore-btn {
+  margin: 10px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background-color: #393e46;
+  position: relative;
+  color: #eeeeee;
+  font-size: 0.95rem;
+}
+.explore-btn::after {
+  content: "";
+  position: absolute;
+  top: -5%;
+  left: -5%;
+  width: 110%;
+  height: 110%;
+  border-radius: 50px;
+  background-image: linear-gradient(
+    var(--gradient-angle),
+    #fa709a 0%,
+    #fee140 100%
+  );
+  filter: blur(7px);
+  z-index: -1;
+  animation: rotation 2.5s linear infinite;
+}
+
+@keyframes rotation {
+  0% {
+    --gradient-angle: 0deg;
+  }
+  100% {
+    --gradient-angle: 360deg;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 100%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-top {
+    font-size: 15vw;
+  }
+  .hero-bottom {
+    font-size: 5.5vw;
+    margin-top: 1;
+  }
+}

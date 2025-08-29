@@ -1,0 +1,21 @@
+.profile-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    border: 1px solid #393E46;
+    color: #393E46;
+    margin: 0 5px;
+    cursor: pointer;
+    background-color: transparent;
+}
+.round-ico{
+    border-radius: 50px;
+    padding: 8px;
+    background-color: #393E46;
+    color: white;
+    margin: 0 10px !important;
+}
+.profile-icon:active{
+    color: black;
+}

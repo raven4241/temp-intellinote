@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Myeongjo&display=swap');
+@font-face {
+    font-family: 'googleSans';
+    src: url('./assets/fonts/GoogleSans-Regular.ttf');
+}
+
+.App{
+  height: 100%;
+  width: 100dvw;
+  font-family: 'googleSans', sans-serif;
+}
